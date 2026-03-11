@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "role": "user"
+    },
+    {
+      "name": "Alice",
+      "age": 25
+    }
+  ],
+  "settings": {
+    "theme": "dark",
+    "notifications": true,
+    "version": "1.0.0"
+  },
+  "newKey": "newValue"
+}
